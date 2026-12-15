@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 03:57:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:16:33 +0000</lastBuildDate>
     <item>
       <title>银行资本监管改革与地方政府债券融资成本——兼论完善政府债务管理长效机制</title>
       <link>http://www.jryj.org.cn/CN/abstract/abstract1653.shtml</link>
@@ -40,6 +40,12 @@
       <guid isPermaLink="false">guanli-kexue-xuebao|银行链主型平台产融共享数据定价策略|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261013</guid>
     </item>
     <item>
+      <title>银行链主型平台产融共享数据定价策略</title>
+      <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261013</link>
+      <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">guanli-kexue-xuebao|银行链主型平台产融共享数据定价策略|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261013</guid>
+    </item>
+    <item>
       <title>银行金融科技创新与实体经济投资“扩量提质”:信贷逻辑与服务边界</title>
       <link>http://www.jryj.org.cn/CN/abstract/abstract1657.shtml</link>
       <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;银行金融科技创新与实体经济投资“扩量提质”:信贷逻辑与服务边界 彭红枫, 张景静 金融研究. 2026, ( 9 ): 114-132. 摘要 ( 383 ) 正文 (582KB) ( 363 ) 补充材料 本文基于银企匹配样本,采用多方法交叉验证识别银行专利测度银行金融科技创新,进而考察其如何影响客户企业投资。研究发现,投资数量层面,银行金融科技创新通过提升信贷可得性与延长信贷期限的融资优化机制,以及抑制信贷资金引致的增持现金及金融资产的监督机制,显著促进客户企业投资。投资质量层面,银行金融科技创新的融资优化机制有助于缓解投资不足企业的非效率投资,但整体没有通过强化信贷监督提升企业投资效率。原因在于,银行金融科技创新赋能下的偏向性信贷配置使低风险低生产率企业获得了更多授信,这削弱银行实施信贷监督激励的同时也限制了信贷资源流向高效率企业。本文从银企信贷关系视角揭示了银行金融科技创新服务实体经济投资的信贷逻辑与现实约束,为优化信贷配置与提升金融服务实体经济质效提供了启示。</description>
@@ -50,12 +56,6 @@
       <link>http://www.jryj.org.cn/CN/abstract/abstract1653.shtml</link>
       <description>期刊：金融研究&lt;br/&gt;等级：A2</description>
       <guid isPermaLink="false">jinrong-yanjiu|银行资本监管改革与地方政府债券融资成本——兼论完善政府债务管理长效机制|http://www.jryj.org.cn/CN/abstract/abstract1653.shtml</guid>
-    </item>
-    <item>
-      <title>银行资产负债结构、放贷能力与货币政策传导效果——基于政府债券增持的视角</title>
-      <link>http://www.jryj.org.cn/CN/abstract/abstract1662.shtml</link>
-      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;银行资产负债结构、放贷能力与货币政策传导效果——基于政府债券增持的视角 战明华, 严匡穗, 卢垚 金融研究. 2026, ( 10 ): 1-19. 摘要 ( 577 ) 正文 (621KB) ( 509 ) 补充材料 政府债券增持改变银行资产配置结构,进而对货币政策信贷渠道的传导效果产生影响。传统观点认为,政府债券与银行贷款存在资产替代关系,政府债券规模扩张将挤出银行贷款,削弱货币政策银行信贷渠道的传导效率。但这一观点未充分考虑政府债券可为银行带来的资产缓冲和风险缓释方面的潜在增益。本文基于2013年第一季度至2023年第四季度我国上市商业银行数据,从银行资产负债表特征出发,实证检验政府债券增持对货币政策信贷渠道的影响及其作用机制。结果表明,政府债券增持可通过改善资产流动性和缓释风险约束,增强银行对宽松货币政策的信贷供给响应,且这一作用在小微企业贷款中更为突出。进一步研究显示,相较于地方政府债券,国债通过改善银行流动性和缓解资本约束强化信贷响应的作用更为明显。本文为理解政府债券发行的宏观影响补充了视角,为如何优化货币政策调控方式、服务经济高质量发展提供了一定政策参考。</description>
-      <guid isPermaLink="false">jinrong-yanjiu|银行资产负债结构、放贷能力与货币政策传导效果——基于政府债券增持的视角|http://www.jryj.org.cn/CN/abstract/abstract1662.shtml</guid>
     </item>
     <item>
       <title>银行资产负债结构、放贷能力与货币政策传导效果——基于政府债券增持的视角</title>
@@ -120,14 +120,14 @@
     <item>
       <title>贸易冲突下企业提前布局战略性新兴产业的韧性效应——基于美国对华出口管制的场景</title>
       <link>http://www.jryj.org.cn/CN/abstract/abstract1665.shtml</link>
-      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;贸易冲突下企业提前布局战略性新兴产业的韧性效应——基于美国对华出口管制的场景 赵艳平, 韩颜祯, 梁正一 金融研究. 2026, ( 10 ): 58-76. 摘要 ( 248 ) 正文 (591KB) ( 229 ) 补充材料 布局战略性新兴产业是培育新质生产力和应对外部制裁的关键举措,本文研究贸易冲突下我国企业提前布局战略性新兴产业的韧性效应,主要发现:(1)企业提前布局战略性新兴产业能够弱化美国对华出口管制对产品市场份额与资本市场价值的负向冲击,呈现出韧性效应;(2)机制检验表明,提前布局战略性新兴产业能够实现供应链自主可控、吸引政府资源支持、提振产业链和资本市场投资者信心,从而强化企业韧性;(3)企业设立的战略性新兴产业子公司数量越多、规模越大时,上述效果更为明显;(4)上述效应需要坚实的制度环境保障,在地方政府更加重视创新、人才培养基础较好、要素市场化配置水平较高地区更加突出;(5)经济后果检验表明,上述韧性效应能够实现“稳就业”和“保税收”的良好社会效益。本文研究为有效应对国际贸易冲突、加快培育新质生产力提供了理论与政策参考。</description>
+      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;贸易冲突下企业提前布局战略性新兴产业的韧性效应——基于美国对华出口管制的场景 赵艳平, 韩颜祯, 梁正一 金融研究. 2026, ( 10 ): 58-76. 摘要 ( 265 ) 正文 (591KB) ( 243 ) 补充材料 布局战略性新兴产业是培育新质生产力和应对外部制裁的关键举措,本文研究贸易冲突下我国企业提前布局战略性新兴产业的韧性效应,主要发现:(1)企业提前布局战略性新兴产业能够弱化美国对华出口管制对产品市场份额与资本市场价值的负向冲击,呈现出韧性效应;(2)机制检验表明,提前布局战略性新兴产业能够实现供应链自主可控、吸引政府资源支持、提振产业链和资本市场投资者信心,从而强化企业韧性;(3)企业设立的战略性新兴产业子公司数量越多、规模越大时,上述效果更为明显;(4)上述效应需要坚实的制度环境保障,在地方政府更加重视创新、人才培养基础较好、要素市场化配置水平较高地区更加突出;(5)经济后果检验表明,上述韧性效应能够实现“稳就业”和“保税收”的良好社会效益。本文研究为有效应对国际贸易冲突、加快培育新质生产力提供了理论与政策参考。</description>
       <guid isPermaLink="false">jinrong-yanjiu|贸易冲突下企业提前布局战略性新兴产业的韧性效应——基于美国对华出口管制的场景|http://www.jryj.org.cn/CN/abstract/abstract1665.shtml</guid>
     </item>
     <item>
-      <title>贸易冲突下企业提前布局战略性新兴产业的韧性效应——基于美国对华出口管制的场景</title>
-      <link>http://www.jryj.org.cn/CN/abstract/abstract1665.shtml</link>
-      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;贸易冲突下企业提前布局战略性新兴产业的韧性效应——基于美国对华出口管制的场景 赵艳平, 韩颜祯, 梁正一 金融研究. 2026, ( 10 ): 58-76. 摘要 ( 265 ) 正文 (591KB) ( 243 ) 补充材料 布局战略性新兴产业是培育新质生产力和应对外部制裁的关键举措,本文研究贸易冲突下我国企业提前布局战略性新兴产业的韧性效应,主要发现:(1)企业提前布局战略性新兴产业能够弱化美国对华出口管制对产品市场份额与资本市场价值的负向冲击,呈现出韧性效应;(2)机制检验表明,提前布局战略性新兴产业能够实现供应链自主可控、吸引政府资源支持、提振产业链和资本市场投资者信心,从而强化企业韧性;(3)企业设立的战略性新兴产业子公司数量越多、规模越大时,上述效果更为明显;(4)上述效应需要坚实的制度环境保障,在地方政府更加重视创新、人才培养基础较好、要素市场化配置水平较高地区更加突出;(5)经济后果检验表明,上述韧性效应能够实现“稳就业”和“保税收”的良好社会效益。本文研究为有效应对国际贸易冲突、加快培育新质生产力提供了理论与政策参考。</description>
-      <guid isPermaLink="false">jinrong-yanjiu|贸易冲突下企业提前布局战略性新兴产业的韧性效应——基于美国对华出口管制的场景|http://www.jryj.org.cn/CN/abstract/abstract1665.shtml</guid>
+      <title>贷款年化利率明示政策和金融消费者保护——基于行为经济学的视角</title>
+      <link>http://www.jryj.org.cn/CN/abstract/abstract1680.shtml</link>
+      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;贷款年化利率明示政策和金融消费者保护——基于行为经济学的视角 王茂斌, 陈雅馨, 冯慧, 孔东民 金融研究. 2026, ( 11 ): 132-149. 摘要 ( 25 ) 正文 (568KB) ( 19 ) 补充材料 消费者权益保护是坚持以人民为中心的具体体现。本文以央行贷款年化利率明示政策为研究对象,结合大样本金融消费投诉数据,检验基于认知偏差矫正的金融监管能否通过规范贷款利率信息展示来保护消费者权益。研究发现,政策落地后,与贷款利率不明相关的金融消费者投诉显著减少。分组分析表明,该政策对金融素养弱势群体的保护作用更强;银行保险业金融机构与地方金融组织及助贷平台均有效落实了政策,但地方金融组织及助贷平台在落实时存在时滞。机制层面,政策有效缓解了消费者因有限注意偏差而在显著信息诱导下进行信贷决策的问题。此外,该政策还显著降低了相关的涉诉金额,减少了消费者经济损失。本文为行为监管政策保护消费者权益、促进市场公平竞争提供了经验证据。</description>
+      <guid isPermaLink="false">jinrong-yanjiu|贷款年化利率明示政策和金融消费者保护——基于行为经济学的视角|http://www.jryj.org.cn/CN/abstract/abstract1680.shtml</guid>
     </item>
     <item>
       <title>财政政策如何提质增效?——基于生产网络的政策传导机制研究</title>
@@ -174,14 +174,14 @@
     <item>
       <title>股权结构的流动性冲击敞口如何影响债券信用利差——基于不确定性风险和治理效应视角的检验</title>
       <link>http://www.jryj.org.cn/CN/abstract/abstract1667.shtml</link>
-      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;股权结构的流动性冲击敞口如何影响债券信用利差——基于不确定性风险和治理效应视角的检验 江轩宇, 白鸽, 柯俊强, 许心缘 金融研究. 2026, ( 10 ): 95-112. 摘要 ( 198 ) 正文 (624KB) ( 271 ) 补充材料 公募基金持股相对集中且流动性交易方向趋同,这会引发上市公司的股权结构流动性冲击敞口。在推进资本市场高质量发展的背景下,本文研究上市公司股权结构流动性冲击敞口是否以及如何影响其发行债券的信用利差。研究发现,股权结构流动性冲击敞口越大,债券信用利差越高。机制在于流动性冲击敞口会推升债券投资者的风险不确定性感知,并降低机构投资者的监督投入水平。进一步分析显示,债券持有人信息掌握越丰富、公司治理结构越完善,推升作用越弱;主动型基金持股敞口的影响比被动型基金更显著,对角线因素、基金净赎回引致的流动性冲击敞口是债券信用利差上升的主要因素。本文丰富了股权结构流动性冲击敞口的经济后果和债券信用跨市场定价的相关研究,为防范股市流动性冲击向债券市场传染、更好地培育耐心资本提供了一定的政策启示。</description>
+      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;股权结构的流动性冲击敞口如何影响债券信用利差——基于不确定性风险和治理效应视角的检验 江轩宇, 白鸽, 柯俊强, 许心缘 金融研究. 2026, ( 10 ): 95-112. 摘要 ( 204 ) 正文 (624KB) ( 317 ) 补充材料 公募基金持股相对集中且流动性交易方向趋同,这会引发上市公司的股权结构流动性冲击敞口。在推进资本市场高质量发展的背景下,本文研究上市公司股权结构流动性冲击敞口是否以及如何影响其发行债券的信用利差。研究发现,股权结构流动性冲击敞口越大,债券信用利差越高。机制在于流动性冲击敞口会推升债券投资者的风险不确定性感知,并降低机构投资者的监督投入水平。进一步分析显示,债券持有人信息掌握越丰富、公司治理结构越完善,推升作用越弱;主动型基金持股敞口的影响比被动型基金更显著,对角线因素、基金净赎回引致的流动性冲击敞口是债券信用利差上升的主要因素。本文丰富了股权结构流动性冲击敞口的经济后果和债券信用跨市场定价的相关研究,为防范股市流动性冲击向债券市场传染、更好地培育耐心资本提供了一定的政策启示。</description>
       <guid isPermaLink="false">jinrong-yanjiu|股权结构的流动性冲击敞口如何影响债券信用利差——基于不确定性风险和治理效应视角的检验|http://www.jryj.org.cn/CN/abstract/abstract1667.shtml</guid>
     </item>
     <item>
-      <title>股权结构的流动性冲击敞口如何影响债券信用利差——基于不确定性风险和治理效应视角的检验</title>
-      <link>http://www.jryj.org.cn/CN/abstract/abstract1667.shtml</link>
-      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;股权结构的流动性冲击敞口如何影响债券信用利差——基于不确定性风险和治理效应视角的检验 江轩宇, 白鸽, 柯俊强, 许心缘 金融研究. 2026, ( 10 ): 95-112. 摘要 ( 204 ) 正文 (624KB) ( 317 ) 补充材料 公募基金持股相对集中且流动性交易方向趋同,这会引发上市公司的股权结构流动性冲击敞口。在推进资本市场高质量发展的背景下,本文研究上市公司股权结构流动性冲击敞口是否以及如何影响其发行债券的信用利差。研究发现,股权结构流动性冲击敞口越大,债券信用利差越高。机制在于流动性冲击敞口会推升债券投资者的风险不确定性感知,并降低机构投资者的监督投入水平。进一步分析显示,债券持有人信息掌握越丰富、公司治理结构越完善,推升作用越弱;主动型基金持股敞口的影响比被动型基金更显著,对角线因素、基金净赎回引致的流动性冲击敞口是债券信用利差上升的主要因素。本文丰富了股权结构流动性冲击敞口的经济后果和债券信用跨市场定价的相关研究,为防范股市流动性冲击向债券市场传染、更好地培育耐心资本提供了一定的政策启示。</description>
-      <guid isPermaLink="false">jinrong-yanjiu|股权结构的流动性冲击敞口如何影响债券信用利差——基于不确定性风险和治理效应视角的检验|http://www.jryj.org.cn/CN/abstract/abstract1667.shtml</guid>
+      <title>职工基本养老保险缴费基数的代际流动效应:理论与实证</title>
+      <link>http://www.jryj.org.cn/CN/abstract/abstract1677.shtml</link>
+      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;职工基本养老保险缴费基数的代际流动效应:理论与实证 张征宇, 张思哲, 曹思力 金融研究. 2026, ( 11 ): 76-94. 摘要 ( 32 ) 正文 (1338KB) ( 24 ) 补充材料 社保缴费制度具有收入再分配功能,并可能通过改变家庭财富与投资决策影响代际流动性。本文以职工基本养老保险缴费基数下限为切入点,在信贷约束背景下构建世代交叠模型,发现缴费基数下限比例会通过“挤出效应”与“财富效应”影响家庭人力资本投资决策,进而提出“转移矩阵回归”方法进行实证检验。基于合规参保家庭样本,研究发现:(1)基数下限比例过高会挤出低收入家庭对子代的人力资本投资,阻碍其代际向上流动,中等收入家庭的挤出效应可被财富效应补偿;(2)该效应进一步扩大子代收入差距,并通过“水平效应”与“分布效应”影响子代经济地位。本文为当前社保“降费减负”改革提供了微观层面的代际流动证据,适度减轻低收入参保家庭的即期缴费负担有助于释放其人力资本投资空间,促进社会代际流动与机会公平。</description>
+      <guid isPermaLink="false">jinrong-yanjiu|职工基本养老保险缴费基数的代际流动效应:理论与实证|http://www.jryj.org.cn/CN/abstract/abstract1677.shtml</guid>
     </item>
     <item>
       <title>耐心资本:基本特征、识别策略与实体效应</title>
@@ -196,10 +196,22 @@
       <guid isPermaLink="false">guanli-kexue-xuebao|考虑在线评论和自选择偏差的产品线策略研究|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260707</guid>
     </item>
     <item>
+      <title>绿色债券的经营风险缓释效应研究——基于风险分担与风险管理视角</title>
+      <link>http://www.jryj.org.cn/CN/abstract/abstract1678.shtml</link>
+      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;绿色债券的经营风险缓释效应研究——基于风险分担与风险管理视角 邓祎璐, 杨雨琪, 黄健峤 金融研究. 2026, ( 11 ): 95-112. 摘要 ( 35 ) 正文 (612KB) ( 33 ) 补充材料 在落实“双碳”目标的背景下,绿色金融能否在支持绿色转型的同时增强企业经营稳定性,是需要探讨的现实问题。本文以2015—2021年沪深A股上市公司为样本,考察绿色债券发行的经营风险缓释效应及其作用机制。研究发现,绿色债券发行后企业盈利波动性显著下降,即绿色债券发挥了经营风险缓释效应。机制分析表明,绿色债券发行通过风险分担与风险管理两条路径发挥作用:一方面,绿色债券发行通过降低外部融资成本、增强内部融资能力、弱化经营杠杆的放大效应以及降低供应链风险,发挥风险分担功能;另一方面,绿色债券发行促使管理层加强内部一般风险与绿色风险治理,并强化外部分析师一般风险识别与监管机构绿色风险监督动机,发挥风险管理功能。本文从金融功能视角揭示了绿色债券的微观风险治理逻辑,为完善绿色金融体系和企业绿色风险治理提供了经验证据。</description>
+      <guid isPermaLink="false">jinrong-yanjiu|绿色债券的经营风险缓释效应研究——基于风险分担与风险管理视角|http://www.jryj.org.cn/CN/abstract/abstract1678.shtml</guid>
+    </item>
+    <item>
       <title>绳愆纠谬:IPO现场督导制度对保荐机构的治理效应</title>
       <link>http://www.jryj.org.cn/CN/abstract/abstract1628.shtml</link>
       <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;绳愆纠谬:IPO现场督导制度对保荐机构的治理效应 薛爽, 高琪, 王禹 金融研究. 2026, ( 6 ): 188-206. 摘要 ( 140 ) 正文 (910KB) ( 79 ) 补充材料 本文考察IPO现场督导制度能否引导保荐机构勤勉尽责并充分发挥资本市场“看门人”作用。研究发现,IPO现场督导具有显著的治理效应,能够提高保荐机构后续IPO项目的执业质量,表现为招股说明书初次申报稿信息披露质量提升、证券交易所首轮审核问询强度降低以及保荐机构首轮审核问询回复质量改善。机制检验表明,治理效应主要通过监管威慑效应和保荐机构学习效应两条路径实现。进一步分析显示,IPO现场督导主要降低了交易所对信息披露完整性与业务合规性等综合性信息的问询,但对财务核算与会计处理类问题的影响相对有限。此外,对盈利能力较弱的保荐机构,IPO现场督导的治理作用更大。本文系统检验了IPO现场督导制度对保荐机构的影响,为压实新股发行全链条监管提供了经验证据。</description>
       <guid isPermaLink="false">jinrong-yanjiu|绳愆纠谬:ipo现场督导制度对保荐机构的治理效应|http://www.jryj.org.cn/CN/abstract/abstract1628.shtml</guid>
+    </item>
+    <item>
+      <title>结构性分成激励与地方政府债务融资行为——兼论中国宏观部门债务结构变化的财政动因</title>
+      <link>http://www.jryj.org.cn/CN/abstract/abstract1674.shtml</link>
+      <description>期刊：金融研究&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">jinrong-yanjiu|结构性分成激励与地方政府债务融资行为——兼论中国宏观部门债务结构变化的财政动因|http://www.jryj.org.cn/CN/abstract/abstract1674.shtml</guid>
     </item>
     <item>
       <title>管理世界杂志开通微信平台</title>
@@ -266,6 +278,12 @@
       <link>http://www.jryj.org.cn/CN/abstract/abstract1633.shtml</link>
       <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;科创债发行的行业溢出效应——来自债券发行定价的证据 刘颖斐, 李豪飞, 林晚发, 祝小全 金融研究. 2026, ( 7 ): 77-94. 摘要 ( 519 ) 正文 (549KB) ( 802 ) 补充材料 在加快建设与科技创新相适应的科技金融体系背景下,本文考察了科创债发行对债券市场的经济效应。研究发现:(1)科创债发行产生了显著的同行业正向溢出效应,有效降低了同行业非科创债的发行利差。(2)溢出效应主要通过两条渠道实现:一是带动同行业非科创企业增加研发投入;二是提升了行业整体信息透明度及非科创债的研发信息披露质量,从而降低发行利差。(3)上述效应在初始违约风险较高、外部监督较强、“卡脖子”关键领域、募集资金直接投向科创项目占比较高、评级较低、期限较长以及非研发操纵的样本中更为突出。基于上述发现,本文从科创债视角出发,提出了优化科技金融服务体系、赋能国家创新驱动发展战略的政策建议。</description>
       <guid isPermaLink="false">jinrong-yanjiu|科创债发行的行业溢出效应——来自债券发行定价的证据|http://www.jryj.org.cn/CN/abstract/abstract1633.shtml</guid>
+    </item>
+    <item>
+      <title>破产审判改革与资源配置效率——基于企业成本粘性的视角</title>
+      <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261005</link>
+      <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">guanli-kexue-xuebao|破产审判改革与资源配置效率——基于企业成本粘性的视角|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261005</guid>
     </item>
     <item>
       <title>破产审判改革与资源配置效率——基于企业成本粘性的视角</title>
@@ -372,12 +390,6 @@
     <item>
       <title>数据共享与企业创新——来自用户数字足迹的证据</title>
       <link>http://www.jryj.org.cn/CN/abstract/abstract1668.shtml</link>
-      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;数据共享与企业创新——来自用户数字足迹的证据 王瀚迪, 黄先海 金融研究. 2026, ( 10 ): 113-131. 摘要 ( 322 ) 正文 (604KB) ( 258 ) 补充材料 我国超大规模市场孕育了海量的数据资源,充分激发数据要素的创新潜能对培育新质生产力、赋能高质量发展至关重要。本文通过收集移动应用程序的隐私政策协议识别数据共享行为,考察了用户数字足迹的流动共享对企业创新的影响。基于2010—2020年上市公司供应链信息与全国税收调查数据库的匹配样本,研究发现,上游供应商利用数字化渠道收集用户数字足迹,并向下游客户企业共享这些数据,能够显著推动客户企业的创新增长,该结果经一系列稳健性检验保持成立。机制检验表明,用户数字足迹数据的共享主要通过研发模式变革、人力资本升级、供需匹配优化以及知识体系建构四方面渠道驱动企业创新。此外,当供应商与客户的经营范围更为相似、客户的数字化投入更高以及所在地区的数据政策更为完善时,数据共享的创新激励效果更显著。本文从专有数据共享视角拓展了对数据要素创新价值的理解,为数据驱动创新的实践路径提供了启示。</description>
-      <guid isPermaLink="false">jinrong-yanjiu|数据共享与企业创新——来自用户数字足迹的证据|http://www.jryj.org.cn/CN/abstract/abstract1668.shtml</guid>
-    </item>
-    <item>
-      <title>数据共享与企业创新——来自用户数字足迹的证据</title>
-      <link>http://www.jryj.org.cn/CN/abstract/abstract1668.shtml</link>
       <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;数据共享与企业创新——来自用户数字足迹的证据 王瀚迪, 黄先海 金融研究. 2026, ( 10 ): 113-131. 摘要 ( 334 ) 正文 (604KB) ( 263 ) 补充材料 我国超大规模市场孕育了海量的数据资源,充分激发数据要素的创新潜能对培育新质生产力、赋能高质量发展至关重要。本文通过收集移动应用程序的隐私政策协议识别数据共享行为,考察了用户数字足迹的流动共享对企业创新的影响。基于2010—2020年上市公司供应链信息与全国税收调查数据库的匹配样本,研究发现,上游供应商利用数字化渠道收集用户数字足迹,并向下游客户企业共享这些数据,能够显著推动客户企业的创新增长,该结果经一系列稳健性检验保持成立。机制检验表明,用户数字足迹数据的共享主要通过研发模式变革、人力资本升级、供需匹配优化以及知识体系建构四方面渠道驱动企业创新。此外,当供应商与客户的经营范围更为相似、客户的数字化投入更高以及所在地区的数据政策更为完善时,数据共享的创新激励效果更显著。本文从专有数据共享视角拓展了对数据要素创新价值的理解,为数据驱动创新的实践路径提供了启示。</description>
       <guid isPermaLink="false">jinrong-yanjiu|数据共享与企业创新——来自用户数字足迹的证据|http://www.jryj.org.cn/CN/abstract/abstract1668.shtml</guid>
     </item>
@@ -454,6 +466,12 @@
       <guid isPermaLink="false">guanli-kexue-xuebao|政府引导基金与风险投资机构的合作投资策略|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260909</guid>
     </item>
     <item>
+      <title>技术变革下的基金能力——基金能适应量化交易的冲击吗？</title>
+      <link>http://www.jryj.org.cn/CN/abstract/abstract1683.shtml</link>
+      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;技术变革下的基金能力——基金能适应量化交易的冲击吗？ 何家璇, 张静怡, 罗荣华 金融研究. 2026, ( 11 ): 187-206. 摘要 ( 29 ) 正文 (621KB) ( 30 ) 补充材料 在量化交易快速发展并深刻改变市场环境的背景下,本文考察其对传统主观公募基金(主动型开放式公募基金中剔除量化基金)的影响。研究发现,主观公募基金持仓的量化交易强度与未来业绩的关系在2021年前后发生显著转变,由负相关转为正相关,表明主观公募基金开始主动适应量化交易带来的市场变化。机制分析显示,这一适应主要通过“流动性改善效应”和“定价效率提升效应”两条路径实现:前者通过改善持仓流动性、降低预防性现金需求提升业绩;后者通过降低换手率和持仓集中度,提升基金业绩并降低风险。在此基础上,本文构建“量化交易适应能力”指标以衡量基金适应市场环境变化的能力。结果显示,该指标能够显著预测基金未来业绩,且不能被选股、市场择时、流动性择时等传统基金能力指标所解释。本文拓展了对量化交易的经济后果和基金能力的认识,为技术变革背景下基金行业高质量发展提供参考。</description>
+      <guid isPermaLink="false">jinrong-yanjiu|技术变革下的基金能力——基金能适应量化交易的冲击吗？|http://www.jryj.org.cn/CN/abstract/abstract1683.shtml</guid>
+    </item>
+    <item>
       <title>房地产下行背景下提振居民消费的宏观政策研究</title>
       <link>http://www.jryj.org.cn/CN/abstract/abstract1641.shtml</link>
       <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;房地产下行背景下提振居民消费的宏观政策研究 梅冬州, 王宝玲 金融研究. 2026, ( 8 ): 19-37. 摘要 ( 502 ) 正文 (2132KB) ( 432 ) 补充材料 本文通过实证研究与理论建模,系统剖析房地产市场下行冲击对消费的宏观影响。基于贝叶斯向量自回归模型的实证分析表明,房价下跌对不同收入群体消费的冲击存在显著差异,低收入群体消费降幅显著高于高收入群体,也是总消费走弱的主要因素。为厘清这一传导机制,本文构建包含受信贷约束与不受信贷约束家庭的两代理人新凯恩斯模型。数值模拟结果显示,房价下跌通过金融摩擦与土地财政两个渠道放大经济下行压力。其中,受信贷约束的低收入家庭消费与当期收入强相关,收入下滑直接降低其消费;高收入家庭可通过调整储蓄资产平滑消费。当低收入家庭占比上升时,其消费下降将进一步引致非房产部门产出下降、工资加速下滑,形成收入和总消费持续走弱的负反馈循环。政策评估结果显示,降息缓解投资下降的效果较为显著,但对低收入群体消费的直接提振作用有限;提振消费更有赖于财政政策精准发力。实践中应发挥货币政策与财政政策协同作用,构建投资消费双轮驱动格局。</description>
@@ -476,6 +494,18 @@
       <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261012</link>
       <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
       <guid isPermaLink="false">guanli-kexue-xuebao|心理关口、涨跌停板制度与期权定价|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261012</guid>
+    </item>
+    <item>
+      <title>心理关口、涨跌停板制度与期权定价</title>
+      <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261012</link>
+      <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">guanli-kexue-xuebao|心理关口、涨跌停板制度与期权定价|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261012</guid>
+    </item>
+    <item>
+      <title>当朋友成为创业伙伴——先前友谊如何影响创业绩效</title>
+      <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261008</link>
+      <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">guanli-kexue-xuebao|当朋友成为创业伙伴——先前友谊如何影响创业绩效|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261008</guid>
     </item>
     <item>
       <title>当朋友成为创业伙伴——先前友谊如何影响创业绩效</title>
@@ -508,10 +538,10 @@
       <guid isPermaLink="false">guanli-kexue-xuebao|平台间的非强制性独家协议竞争研究|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260705</guid>
     </item>
     <item>
-      <title>市场化退市改革中的价格压力机制研究——基于一元退市“磁吸效应”的微观证据</title>
-      <link>http://www.jryj.org.cn/CN/abstract/abstract1672.shtml</link>
-      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;市场化退市改革中的价格压力机制研究——基于一元退市“磁吸效应”的微观证据 石阳, 宋佳, 杨刚 金融研究. 2026, ( 10 ): 188-206. 摘要 ( 211 ) 正文 (989KB) ( 441 ) 补充材料 本文将市场断路器领域的磁吸效应概念拓展至资本市场退市制度研究,利用2022—2023年A股个股日度数据,检验了股价在低价区间向1元退市红线加速逼近的现象及其产生机理。研究发现:(1)当股价低于2元后,价格下降对未来触及退市红线的边际提升作用显著增强,且股价越接近1元,下行速度与波动幅度越大,体现了“一元退市磁吸效应”的存在。(2)上述发现在控制了ST状态、涨跌幅限制、公司基本面困境等因素后依然成立。(3)投资者对退市风险的关注度上升、情绪转向负面以及股票流动性降低,是主要作用渠道。(4)进一步分析显示,磁吸效应还会加剧市场买卖不平衡、放大价格波动,并伴随知情交易者参与度的降低。本文为交易类退市制度如何实现市场出清提供了微观证据,也为完善资本市场定价功能提供了参考。</description>
-      <guid isPermaLink="false">jinrong-yanjiu|市场化退市改革中的价格压力机制研究——基于一元退市“磁吸效应”的微观证据|http://www.jryj.org.cn/CN/abstract/abstract1672.shtml</guid>
+      <title>市场监管水平与技术创新——基于行政处罚数据的经验分析</title>
+      <link>http://www.jryj.org.cn/CN/abstract/abstract1681.shtml</link>
+      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;市场监管水平与技术创新——基于行政处罚数据的经验分析 余泳泽, 陈建, 黄佳凤, 贺佳 金融研究. 2026, ( 11 ): 150-167. 摘要 ( 30 ) 正文 (571KB) ( 39 ) 补充材料 发挥市场监管职能,提升宏观经济治理效能,是推动经济高质量发展的重要途径。本文结合地级市行政处罚数据和上市公司数据,考察市场监管对技术创新的影响及其作用机制。研究发现:(1)市场监管对技术创新具有激励作用,体现为创新数量增长、质量提升和关键核心技术突破,其中竞争保护类、质量技术类和绿色环保类监管表现出更强的激励效应。(2)市场监管通过强化市场竞争和促进市场选择发挥作用。(3)监管的创新驱动效果在市场化程度更高的地区、法治环境和知识产权保护更好的地区,以及非税收入和罚没收入依赖更低的地区更显著。(4)以企业信息公示制度为代表的信用监管能够强化行政处罚的监管效果,以行政审批改革为代表的事前监管则为其提供协同基础,行政处罚中的极值处罚金额存在威慑效应。在统一大市场建设背景下,应持续完善市场监管职能,推进形成统一开放、竞争有序的市场体系,以有效监管激励技术创新。</description>
+      <guid isPermaLink="false">jinrong-yanjiu|市场监管水平与技术创新——基于行政处罚数据的经验分析|http://www.jryj.org.cn/CN/abstract/abstract1681.shtml</guid>
     </item>
     <item>
       <title>市场化退市改革中的价格压力机制研究——基于一元退市“磁吸效应”的微观证据</title>
@@ -562,6 +592,12 @@
       <guid isPermaLink="false">guanli-kexue-xuebao|失之东隅，收之桑榆：技术封锁与创新质量|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261003</guid>
     </item>
     <item>
+      <title>失之东隅，收之桑榆：技术封锁与创新质量</title>
+      <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261003</link>
+      <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">guanli-kexue-xuebao|失之东隅，收之桑榆：技术封锁与创新质量|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261003</guid>
+    </item>
+    <item>
       <title>大样本中识别标杆：社会网络数据包络分析</title>
       <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260709</link>
       <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
@@ -572,12 +608,6 @@
       <link>http://www.jryj.org.cn/CN/abstract/abstract1640.shtml</link>
       <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;外部不确定性冲击、跨境资本异常流动与系统性金融风险防范 邓创, 吴健, 杨晨龙, 邓佳妮 金融研究. 2026, ( 8 ): 1-18. 摘要 ( 739 ) 正文 (2188KB) ( 728 ) 补充材料 本文借助状态空间系统区分外部环境中非预期的正负向波动成分,尝试识别中国经济面临的外部正向和负向不确定性冲击,在此基础上考察两者对系统性金融风险变化的差异化作用,并重点从跨境资本异常流动视角揭示其传导渠道与优化治理路径。研究发现:外部不确定性冲击会放大系统性金融风险水平,且该影响因不确定性方向不同呈现非对称性,负向不确定性影响更为突出;跨境资本异常流动构成重要传导渠道,其中正向不确定性通过逐利动机推升资本外逃概率,而负向不确定性主要通过避险动机增加资本中断和资本撤回概率;汇率弹性提升与跨境资本监管可缓解外部不确定性带来的相关冲击,产业结构优化政策可以有效应对正向不确定性带来的影响,经济主体预期管理则更利于化解负向不确定性带来的扰动,长期来看,全要素生产率提升在风险平抑方面作用显著。</description>
       <guid isPermaLink="false">jinrong-yanjiu|外部不确定性冲击、跨境资本异常流动与系统性金融风险防范|http://www.jryj.org.cn/CN/abstract/abstract1640.shtml</guid>
-    </item>
-    <item>
-      <title>外贸下乡:自贸试验区农村劳动力增收效应的空间断点研究</title>
-      <link>http://www.jryj.org.cn/CN/abstract/abstract1666.shtml</link>
-      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;外贸下乡:自贸试验区农村劳动力增收效应的空间断点研究 张鹏龙, 刘天寒, 田皓允, 胡羽珊 金融研究. 2026, ( 10 ): 77-94. 摘要 ( 164 ) 正文 (1408KB) ( 168 ) 补充材料 在高水平对外开放与乡村振兴协同推进背景下,开放红利能否有效向农村地区传导,是体现制度型开放包容性的重要方面。本文基于2012—2017年和2023—2024年清华大学农村家庭微观数据及地理坐标,利用自贸试验区边界的空间不连续性构建准自然实验,采用空间断点回归识别其农村劳动力增收效应。研究发现,自贸试验区设立显著提高了区内农户家庭收入,且经不同带宽及多重稳健性检验后结论稳定。劳动收入检验表明,增收主要体现为自营工商收入提高。机制分析显示,非农就业、劳动要素回报和融资可得性提升是重要传导渠道,省域贸易特征具有显著调节作用,政策效应也存在地区和家庭异质性。本文为制度型开放的微观收入效应提供了实证依据,也为促进区域协调发展与乡村振兴提供了政策参考。</description>
-      <guid isPermaLink="false">jinrong-yanjiu|外贸下乡:自贸试验区农村劳动力增收效应的空间断点研究|http://www.jryj.org.cn/CN/abstract/abstract1666.shtml</guid>
     </item>
     <item>
       <title>外贸下乡:自贸试验区农村劳动力增收效应的空间断点研究</title>
@@ -618,14 +648,14 @@
     <item>
       <title>地缘政治风险、跨境供应链与中国企业债券信用利差</title>
       <link>http://www.jryj.org.cn/CN/abstract/abstract1663.shtml</link>
-      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;地缘政治风险、跨境供应链与中国企业债券信用利差 苏继影, 谭小芬, 李兴申 金融研究. 2026, ( 10 ): 20-38. 摘要 ( 420 ) 正文 (622KB) ( 453 ) 补充材料 近年来,国际地缘政治风险持续上升,并通过跨境供应链向金融市场传导。本文基于全球供应链数据和中国信用债市场数据,实证检验境外地缘政治风险如何通过跨境供应链影响境内信用债市场。研究发现:境外供应商或下游客户所在经济体的地缘政治风险上升会显著推高境内企业债券信用利差。机制分析表明,境外地缘政治风险一方面会抑制上游供应商的投资和供给能力,且供应商资产不可逆程度越高,该效应越强;另一方面会降低下游客户销售收入,削弱下游市场需求,且客户所在地军事支出越高,该效应越强。进一步分析表明,全球价值链参与度越高、双边产业内贸易程度越深,跨境供应链的风险传导效应越强;而建立境内可替代供应链关系并推进境外供应链多元化布局,则有助于缓解地缘政治风险的跨境传导。此外,地缘政治风险还会通过跨境供应链对国内企业经营表现产生负面影响。本文为构建供应链安全风险评估体系和防范债券市场风险提供了一定启示。</description>
+      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;地缘政治风险、跨境供应链与中国企业债券信用利差 苏继影, 谭小芬, 李兴申 金融研究. 2026, ( 10 ): 20-38. 摘要 ( 432 ) 正文 (622KB) ( 468 ) 补充材料 近年来,国际地缘政治风险持续上升,并通过跨境供应链向金融市场传导。本文基于全球供应链数据和中国信用债市场数据,实证检验境外地缘政治风险如何通过跨境供应链影响境内信用债市场。研究发现:境外供应商或下游客户所在经济体的地缘政治风险上升会显著推高境内企业债券信用利差。机制分析表明,境外地缘政治风险一方面会抑制上游供应商的投资和供给能力,且供应商资产不可逆程度越高,该效应越强;另一方面会降低下游客户销售收入,削弱下游市场需求,且客户所在地军事支出越高,该效应越强。进一步分析表明,全球价值链参与度越高、双边产业内贸易程度越深,跨境供应链的风险传导效应越强;而建立境内可替代供应链关系并推进境外供应链多元化布局,则有助于缓解地缘政治风险的跨境传导。此外,地缘政治风险还会通过跨境供应链对国内企业经营表现产生负面影响。本文为构建供应链安全风险评估体系和防范债券市场风险提供了一定启示。</description>
       <guid isPermaLink="false">jinrong-yanjiu|地缘政治风险、跨境供应链与中国企业债券信用利差|http://www.jryj.org.cn/CN/abstract/abstract1663.shtml</guid>
     </item>
     <item>
-      <title>地缘政治风险、跨境供应链与中国企业债券信用利差</title>
-      <link>http://www.jryj.org.cn/CN/abstract/abstract1663.shtml</link>
-      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;地缘政治风险、跨境供应链与中国企业债券信用利差 苏继影, 谭小芬, 李兴申 金融研究. 2026, ( 10 ): 20-38. 摘要 ( 432 ) 正文 (622KB) ( 468 ) 补充材料 近年来,国际地缘政治风险持续上升,并通过跨境供应链向金融市场传导。本文基于全球供应链数据和中国信用债市场数据,实证检验境外地缘政治风险如何通过跨境供应链影响境内信用债市场。研究发现:境外供应商或下游客户所在经济体的地缘政治风险上升会显著推高境内企业债券信用利差。机制分析表明,境外地缘政治风险一方面会抑制上游供应商的投资和供给能力,且供应商资产不可逆程度越高,该效应越强;另一方面会降低下游客户销售收入,削弱下游市场需求,且客户所在地军事支出越高,该效应越强。进一步分析表明,全球价值链参与度越高、双边产业内贸易程度越深,跨境供应链的风险传导效应越强;而建立境内可替代供应链关系并推进境外供应链多元化布局,则有助于缓解地缘政治风险的跨境传导。此外,地缘政治风险还会通过跨境供应链对国内企业经营表现产生负面影响。本文为构建供应链安全风险评估体系和防范债券市场风险提供了一定启示。</description>
-      <guid isPermaLink="false">jinrong-yanjiu|地缘政治风险、跨境供应链与中国企业债券信用利差|http://www.jryj.org.cn/CN/abstract/abstract1663.shtml</guid>
+      <title>地方隐性债务扩张会影响货币政策传导效率吗？——基于地市数据与企业投资的实证研究</title>
+      <link>http://www.jryj.org.cn/CN/abstract/abstract1675.shtml</link>
+      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;地方隐性债务扩张会影响货币政策传导效率吗？——基于地市数据与企业投资的实证研究 蔡庆丰, 陈栋, 吴奇艳, 陈熠辉 金融研究. 2026, ( 11 ): 40-57. 摘要 ( 45 ) 正文 (634KB) ( 44 ) 补充材料 2026年政府工作报告明确要继续实施更加积极的财政政策和适度宽松的货币政策。在此背景下,研究以地方隐性债务为代表的地方财政风险对货币政策有效性的影响,有助于为理解财政政策与货币政策协同、疏通货币政策传导提供参考。本文基于2010—2024年地方融资平台公司数据,探究了地方隐性债务扩张对宽松货币政策向实体经济传导效率的影响及机制。结果表明,地方隐性债务扩张会削弱宽松货币政策对企业投资的促进作用,降低货币政策的有效性;机制上,其通过挤占企业信贷资源、减少政府扶持以及削弱企业货币政策感知,抑制宽松货币政策对企业投资的提振作用。分组分析表明,这一抑制作用在缺乏“银企纽带”与“政企关联”的企业中更为明显。拓展性分析发现,当企业的信贷资源被挤占时,企业通过增加商业信用作为应对方式来缓解资金压力。</description>
+      <guid isPermaLink="false">jinrong-yanjiu|地方隐性债务扩张会影响货币政策传导效率吗？——基于地市数据与企业投资的实证研究|http://www.jryj.org.cn/CN/abstract/abstract1675.shtml</guid>
     </item>
     <item>
       <title>地方政府债务置换对企业债务违约风险的影响研究</title>
@@ -644,6 +674,12 @@
       <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260901</link>
       <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
       <guid isPermaLink="false">guanli-kexue-xuebao|在竞争中应对关键零部件断供风险的库存策略|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260901</guid>
+    </item>
+    <item>
+      <title>国资监管数字化与国企高管薪酬契约有效性——来自国资在线监管系统上线运行的准自然实验</title>
+      <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261006</link>
+      <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">guanli-kexue-xuebao|国资监管数字化与国企高管薪酬契约有效性——来自国资在线监管系统上线运行的准自然实验|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261006</guid>
     </item>
     <item>
       <title>国资监管数字化与国企高管薪酬契约有效性——来自国资在线监管系统上线运行的准自然实验</title>
@@ -706,6 +742,18 @@
       <guid isPermaLink="false">guanli-kexue-xuebao|协同共生模型研究：基于组织行为基本要素与内外场景的管理模型|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261001</guid>
     </item>
     <item>
+      <title>协同共生模型研究：基于组织行为基本要素与内外场景的管理模型</title>
+      <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261001</link>
+      <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">guanli-kexue-xuebao|协同共生模型研究：基于组织行为基本要素与内外场景的管理模型|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261001</guid>
+    </item>
+    <item>
+      <title>医联网医源性风险：一个前沿研究领域</title>
+      <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261004</link>
+      <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">guanli-kexue-xuebao|医联网医源性风险：一个前沿研究领域|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261004</guid>
+    </item>
+    <item>
       <title>医联网医源性风险：一个前沿研究领域</title>
       <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261004</link>
       <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
@@ -716,6 +764,12 @@
       <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260915</link>
       <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
       <guid isPermaLink="false">guanli-kexue-xuebao|医疗保险整合、医疗选择与城乡健康差异|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260915</guid>
+    </item>
+    <item>
+      <title>区块链如何提高结算效率?——基于公链的视角</title>
+      <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261014</link>
+      <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">guanli-kexue-xuebao|区块链如何提高结算效率?——基于公链的视角|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261014</guid>
     </item>
     <item>
       <title>区块链如何提高结算效率?——基于公链的视角</title>
@@ -778,12 +832,6 @@
       <guid isPermaLink="false">jinrong-yanjiu|分化之谜:绿色信贷纳入mpa考核如何影响工业企业风险承担能力|http://www.jryj.org.cn/CN/abstract/abstract1670.shtml</guid>
     </item>
     <item>
-      <title>分化之谜:绿色信贷纳入MPA考核如何影响工业企业风险承担能力</title>
-      <link>http://www.jryj.org.cn/CN/abstract/abstract1670.shtml</link>
-      <description>期刊：金融研究&lt;br/&gt;等级：A2</description>
-      <guid isPermaLink="false">jinrong-yanjiu|分化之谜:绿色信贷纳入mpa考核如何影响工业企业风险承担能力|http://www.jryj.org.cn/CN/abstract/abstract1670.shtml</guid>
-    </item>
-    <item>
       <title>出版物数字用法的规定</title>
       <link>https://glsj.chinajournal.net.cn/WKB2/WebPublication/wkTextContent.aspx?contentID=cc36a656-d7b8-4cee-912a-75a6117e0133&amp;mid=glsj</link>
       <description>期刊：管理世界&lt;br/&gt;等级：A2&lt;br/&gt;《期刊出版形式规范》说明 期刊编辑规程 学术论文编辑规范 GB 7714—87《文后参考文献著录规则》 科学技术报告、学位论文和学术论文的编写格式 出版物数字用法的规定 中文书刊名称汉语拼音拼写法</description>
@@ -826,16 +874,16 @@
       <guid isPermaLink="false">guanli-kexue-xuebao|减税激励与市场活力——基于“营改增”的分析|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261009</guid>
     </item>
     <item>
+      <title>减税激励与市场活力——基于“营改增”的分析</title>
+      <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261009</link>
+      <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">guanli-kexue-xuebao|减税激励与市场活力——基于“营改增”的分析|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261009</guid>
+    </item>
+    <item>
       <title>内部人股票减持与企业互联网招聘信息管理</title>
       <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260912</link>
       <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
       <guid isPermaLink="false">guanli-kexue-xuebao|内部人股票减持与企业互联网招聘信息管理|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260912</guid>
-    </item>
-    <item>
-      <title>公共数据开放有助于破解银行业小微企业贷款“三元悖论”难题吗？</title>
-      <link>http://www.jryj.org.cn/CN/abstract/abstract1669.shtml</link>
-      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;公共数据开放有助于破解银行业小微企业贷款“三元悖论”难题吗？ 张栋浩, 黄馨雅, 董青马 金融研究. 2026, ( 10 ): 132-150. 摘要 ( 269 ) 正文 (767KB) ( 284 ) 补充材料 公共数据开放凭借打破信息壁垒、整合多方信息以及非竞争性的优势,为破解银行业小微企业贷款“三元悖论”提供了潜在方案。本文基于理论分析,利用手工收集的2013—2022年651家商业银行数据,考察了公共数据开放对银行业小微企业贷款的影响。研究发现,公共数据开放通过降低银行传统抵押品约束和增加小微企业有效信贷需求,有效激励了银行小微企业贷款投放。进一步地,公共数据开放在一定程度上虽有助于破解小微信贷“三元悖论”难题,但需与其他政策协同才能发挥出更好的治理效果。其中,搭建省市一体化公共数据开放平台网络以及推动公共数据开放与金融征信、金融科技创新监管政策的协同,有助于解决小微信贷增量扩面与风险控制难题;而做好公共数据开放和政府性融资担保政策协同则有助于解决银行成本难题。本文为探索公共数据开放赋能经济高质量发展路径提供了借鉴。</description>
-      <guid isPermaLink="false">jinrong-yanjiu|公共数据开放有助于破解银行业小微企业贷款“三元悖论”难题吗？|http://www.jryj.org.cn/CN/abstract/abstract1669.shtml</guid>
     </item>
     <item>
       <title>公共数据开放有助于破解银行业小微企业贷款“三元悖论”难题吗？</title>
@@ -910,6 +958,12 @@
       <guid isPermaLink="false">guanli-kexue-xuebao|供应中断风险下的药品带量采购及其协调机制|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261010</guid>
     </item>
     <item>
+      <title>供应中断风险下的药品带量采购及其协调机制</title>
+      <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261010</link>
+      <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">guanli-kexue-xuebao|供应中断风险下的药品带量采购及其协调机制|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261010</guid>
+    </item>
+    <item>
       <title>企业背景有限合伙人能够提供耐心资本吗？——来自我国私募股权市场的证据</title>
       <link>http://www.jryj.org.cn/CN/abstract/abstract1638.shtml</link>
       <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;企业背景有限合伙人能够提供耐心资本吗？——来自我国私募股权市场的证据 周翔翼, 姚瑶 金融研究. 2026, ( 7 ): 170-188. 摘要 ( 354 ) 正文 (560KB) ( 281 ) 补充材料 非金融企业是我国私募股权基金重要的有限合伙人(Limited Partner,LP)。基于清科数据库2000—2022年LP—基金层面数据,本文实证研究非金融企业LP能否提供耐心资本。研究发现,与非企业LP相比,企业LP所投基金投资的早期科技型项目占比更高,反映出企业LP更耐心。在企业LP中,高技术企业LP最偏好早期科技型初创企业,所投资初创企业的创新密度更高。国资企业LP没有更偏好早期科技型初创企业,但高技术行业的国资企业LP有提供耐心资本的潜力。投资绩效分析发现,高技术企业LP所投基金的退出比例和IPO比例显著低于其他类型LP,原因是高技术企业LP投资时没有挑选财务绩效更高的基金,而是由于战略目标驱动,更偏好早期科技型项目。本文扩展了企业LP参与私募股权投资的研究,有助于理解企业LP的投资偏好,也为培育耐心资本提供经验证据。</description>
@@ -942,12 +996,6 @@
     <item>
       <title>企业“主动”披露违规的短期溢出效应研究——来自同行企业信息披露改善的经验证据</title>
       <link>http://www.jryj.org.cn/CN/abstract/abstract1671.shtml</link>
-      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;企业“主动”披露违规的短期溢出效应研究——来自同行企业信息披露改善的经验证据 阳晴, 林宁, 李青原 金融研究. 2026, ( 10 ): 170-187. 摘要 ( 241 ) 正文 (568KB) ( 261 ) 补充材料 本文考察了上市公司“主动”披露违规对同行企业信息披露的影响。研究发现,“主动”披露违规可以通过声誉竞争和市场预期压力机制缓解同行企业与投资者之间的信息不对称,且该效应主要体现为同行企业在年报文本确定性、风险信息披露强度和前瞻性信息披露强度等方面的提升。进一步分析表明,当事件公司行业地位较高、披露涉己违规、披露严重程度更高的违规、于周中披露、无披露时滞,或同行企业面临更大的融资约束或行业竞争压力时,事件公司“主动”披露违规的短期正向溢出效应更强。本文研究拓展了信息披露领域的研究边界,为提升资本市场信息透明度提供了决策参考。</description>
-      <guid isPermaLink="false">jinrong-yanjiu|企业“主动”披露违规的短期溢出效应研究——来自同行企业信息披露改善的经验证据|http://www.jryj.org.cn/CN/abstract/abstract1671.shtml</guid>
-    </item>
-    <item>
-      <title>企业“主动”披露违规的短期溢出效应研究——来自同行企业信息披露改善的经验证据</title>
-      <link>http://www.jryj.org.cn/CN/abstract/abstract1671.shtml</link>
       <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;企业“主动”披露违规的短期溢出效应研究——来自同行企业信息披露改善的经验证据 阳晴, 林宁, 李青原 金融研究. 2026, ( 10 ): 170-187. 摘要 ( 245 ) 正文 (568KB) ( 264 ) 补充材料 本文考察了上市公司“主动”披露违规对同行企业信息披露的影响。研究发现,“主动”披露违规可以通过声誉竞争和市场预期压力机制缓解同行企业与投资者之间的信息不对称,且该效应主要体现为同行企业在年报文本确定性、风险信息披露强度和前瞻性信息披露强度等方面的提升。进一步分析表明,当事件公司行业地位较高、披露涉己违规、披露严重程度更高的违规、于周中披露、无披露时滞,或同行企业面临更大的融资约束或行业竞争压力时,事件公司“主动”披露违规的短期正向溢出效应更强。本文研究拓展了信息披露领域的研究边界,为提升资本市场信息透明度提供了决策参考。</description>
       <guid isPermaLink="false">jinrong-yanjiu|企业“主动”披露违规的短期溢出效应研究——来自同行企业信息披露改善的经验证据|http://www.jryj.org.cn/CN/abstract/abstract1671.shtml</guid>
     </item>
@@ -968,6 +1016,12 @@
       <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260701</link>
       <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
       <guid isPermaLink="false">guanli-kexue-xuebao|人工智能赋能管理科学研究：范式要素转变与前沿课题|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260701</guid>
+    </item>
+    <item>
+      <title>人大债务监督法制化与地方政府债务风险释放</title>
+      <link>http://www.jryj.org.cn/CN/abstract/abstract1673.shtml</link>
+      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;人大债务监督法制化与地方政府债务风险释放 李志生, 杨晓倩, 杨进 金融研究. 2026, ( 11 ): 1-20. 摘要 ( 51 ) 正文 (734KB) ( 36 ) 补充材料 自2014年新《预算法》修订以来,我国各地区相继修订预算审查监督条例,从法律层面明确了地方人大对地方政府债务的监督职责。本文基于该条例修订的政策冲击,研究发现人大债务监督立法显著提高了专项债的风险溢价,对一般债则无明显影响,且该效应主要表现在财政基础薄弱以及专项债管理水平偏低的地区。机制分析表明,人大债务监督立法通过改善信息披露、强化预算约束,压缩了地方政府隐匿风险的空间,使得此前未充分披露、未充分定价的债务风险得到释放。进一步研究发现,法制化监督有助于提高地方政府债券定价效率和债务资源配置效率。总的看,以法治建设为基础加强人大债务监督职能,是完善地方政府债务管理制度、健全宏观经济治理体系的重要抓手。</description>
+      <guid isPermaLink="false">jinrong-yanjiu|人大债务监督法制化与地方政府债务风险释放|http://www.jryj.org.cn/CN/abstract/abstract1673.shtml</guid>
     </item>
     <item>
       <title>产融合作试点、融资信心提振与劳动关系优化——来自裁判文书大数据的证据</title>
@@ -1042,6 +1096,12 @@
       <guid isPermaLink="false">guanli-kexue-xuebao|中国省域绿氢布局及技术选择随机多目标优化：“制—输—储—用”视角|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261002</guid>
     </item>
     <item>
+      <title>中国省域绿氢布局及技术选择随机多目标优化：“制—输—储—用”视角</title>
+      <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261002</link>
+      <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">guanli-kexue-xuebao|中国省域绿氢布局及技术选择随机多目标优化：“制—输—储—用”视角|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261002</guid>
+    </item>
+    <item>
       <title>中国特色管理学术话语权构建——基于结构主题模型的中外组织文献比较</title>
       <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260612</link>
       <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
@@ -1076,12 +1136,6 @@
       <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260609</link>
       <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
       <guid isPermaLink="false">guanli-kexue-xuebao|中国家庭经济风险测度、国际比较与缓冲机制|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260609</guid>
-    </item>
-    <item>
-      <title>中国企业价格加成和劳动收入份额——基于非中性技术进步视角</title>
-      <link>http://www.jryj.org.cn/CN/abstract/abstract1664.shtml</link>
-      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;中国企业价格加成和劳动收入份额——基于非中性技术进步视角 侯成琪, 师恩泽, 王频 金融研究. 2026, ( 10 ): 39-57. 摘要 ( 221 ) 正文 (1375KB) ( 164 ) 补充材料 价格加成对于劳动收入份额和初次分配格局具有重要影响。鉴于非中性技术进步特征会导致用于估计企业价格加成的DLW方法产生偏误,本文提出了一种非中性技术进步视角下的价格加成估计方法。结果表明,我国企业价格加成的均值为1.21,经历了2012年前的快速下降和2012年后的缓慢上升两个阶段。进一步分析发现,价格加成会通过利润份额渠道影响劳动收入份额,加成每上升10个百分点,利润份额上升1.34个百分点,劳动收入份额下降1.22个百分点。此外,具有更高市场份额的“明星企业”通常具有更高的价格加成和更低的劳动收入份额,进而会导致更高的总体价格加成和更低的总体劳动收入份额,加剧我国改善初次分配格局的压力。本文认为应并行推进针对小微企业的激励扶持和针对大型企业的监管约束,统筹“反内卷”和“反垄断”,不断推动改善我国初次分配格局。</description>
-      <guid isPermaLink="false">jinrong-yanjiu|中国企业价格加成和劳动收入份额——基于非中性技术进步视角|http://www.jryj.org.cn/CN/abstract/abstract1664.shtml</guid>
     </item>
     <item>
       <title>中国企业价格加成和劳动收入份额——基于非中性技术进步视角</title>
@@ -1156,6 +1210,18 @@
       <guid isPermaLink="false">guanli-kexue-xuebao|“不安分”的经济变量：气候变化与企业投资波动|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261007</guid>
     </item>
     <item>
+      <title>“不安分”的经济变量：气候变化与企业投资波动</title>
+      <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261007</link>
+      <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">guanli-kexue-xuebao|“不安分”的经济变量：气候变化与企业投资波动|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261007</guid>
+    </item>
+    <item>
+      <title>IPO申购资金冻结对固定收益市场冲击研究</title>
+      <link>http://www.jryj.org.cn/CN/abstract/abstract1682.shtml</link>
+      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;IPO申购资金冻结对固定收益市场冲击研究 张劲帆, 胡杏, 康炜隆 金融研究. 2026, ( 11 ): 168-186. 摘要 ( 26 ) 正文 (2031KB) ( 53 ) 本文利用A股IPO申购资金全额预缴与冻结制度作为准自然实验,采用2006—2020年数据实证考察股票市场对固定收益市场的跨市场流动性溢出效应。研究发现,IPO申购资金冻结显著推高了主要货币市场利率:在资金冻结期间,银行间、交易所及Shibor的隔夜(7天)利率分别显著上升约9.2(11.4)个、97.3(44.5)个和8.7(10.5)个基点;净冻结资金规模越大,利率上行幅度越显著,且流动性较弱的交易所市场承受了更为剧烈的冲击。各回购市场的交易量也普遍受到冲击。进一步分析表明,申购资金冻结导致中小银行短期同业存单发行利率上升23.3个基点、发行量下降23.8%,但对债券市场的利率与发行影响相对有限。本文揭示了微观流动性冲击在多市场间的传导与共振机制,对审慎出台资本市场资金占用政策、强化跨市场流动性评估与多部门监管协调具有一定启示。</description>
+      <guid isPermaLink="false">jinrong-yanjiu|ipo申购资金冻结对固定收益市场冲击研究|http://www.jryj.org.cn/CN/abstract/abstract1682.shtml</guid>
+    </item>
+    <item>
       <title>GB 7714—87《文后参考文献著录规则》</title>
       <link>https://glsj.chinajournal.net.cn/WKB2/WebPublication/wkTextContent.aspx?contentID=2d67d230-f644-4b0d-8135-423f61ddb41a&amp;mid=glsj</link>
       <description>期刊：管理世界&lt;br/&gt;等级：A2</description>
@@ -1180,6 +1246,18 @@
       <guid isPermaLink="false">guanli-kexue-xuebao|fama-macbeth回归的资产定价约束改进——基于机器学习方法对我国a股市场的研究|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261011</guid>
     </item>
     <item>
+      <title>Fama-MacBeth回归的资产定价约束改进——基于机器学习方法对我国A股市场的研究</title>
+      <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261011</link>
+      <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
+      <guid isPermaLink="false">guanli-kexue-xuebao|fama-macbeth回归的资产定价约束改进——基于机器学习方法对我国a股市场的研究|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20261011</guid>
+    </item>
+    <item>
+      <title>ESG、纵向一体化与产业链尾部风险</title>
+      <link>http://www.jryj.org.cn/CN/abstract/abstract1679.shtml</link>
+      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;ESG、纵向一体化与产业链尾部风险 刘江会, 程一诺, 殷德生 金融研究. 2026, ( 11 ): 113-131. 摘要 ( 28 ) 正文 (703KB) ( 23 ) 补充材料 本文基于2009—2023年中国A股上市公司产业链数据,将ESG因素纳入交易成本与产权理论框架,探讨其对企业组织边界及产业链尾部风险的影响机制。研究发现:第一,产业链整体ESG水平提升能显著降低系统性尾部风险;第二,在“责任穿透”规则下,外部交易与监管合规成本增加,驱动企业通过纵向一体化扩张组织边界,进而有效对冲极端冲击下市场级联失效的风险,纵向一体化是ESG发挥此类风险治理功能的关键中介渠道;第三,分组分析表明,受终端声誉压力影响,下游环节的ESG风险抑制作用更为强烈,链主企业的治理能力显著强化了ESG责任穿透的风险对冲效应。本文提出“ESG责任穿透—纵向一体化—尾部风险治理”的作用链条,为在ESG约束下推进产业链整合,增强产业链韧性提供了微观经验证据和政策启示。</description>
+      <guid isPermaLink="false">jinrong-yanjiu|esg、纵向一体化与产业链尾部风险|http://www.jryj.org.cn/CN/abstract/abstract1679.shtml</guid>
+    </item>
+    <item>
       <title>CEO成长经历与企业并购行为研究——基于改革开放场景的研究</title>
       <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260906</link>
       <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
@@ -1190,6 +1268,12 @@
       <link>https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260903</link>
       <description>期刊：管理科学学报&lt;br/&gt;等级：A2</description>
       <guid isPermaLink="false">guanli-kexue-xuebao|ai直播vs.kol直播：制造商直播模式选择研究|https://jmsc.tju.edu.cn/jmsc/jmsc/article/abstract/20260903</guid>
+    </item>
+    <item>
+      <title>20世纪30—40年代中国的固定汇率和汇率危机</title>
+      <link>http://www.jryj.org.cn/CN/abstract/abstract1676.shtml</link>
+      <description>期刊：金融研究&lt;br/&gt;等级：A2&lt;br/&gt;20世纪30—40年代中国的固定汇率和汇率危机 陈仪, 徐之茵, 金星晔, 管汉晖 金融研究. 2026, ( 11 ): 58-75. 摘要 ( 28 ) 正文 (1362KB) ( 26 ) 补充材料 基于民国时期(1912—1949)《中央银行月报》等一手宏观数据,本文研究了20世纪30—40年代中国固定汇率的运行和解体。研究发现,相较于其他时期,固定汇率时期本国利率与基准国利率的联系更紧密,货币发行和物价更稳定,固定汇率一定程度上发挥了名义锚的作用。研究认为抗日战争是民国汇率危机爆发和固定汇率制度解体的主要肇因,并通过理论建模为民国时期的两次汇率危机提供了统一解释,模型关于其他核心变量的预测也与史实基本相符。本文系统整理了该时期的宏观经济时序数据,确认了法币改革具有“良性改革”的一面,并揭示了战争导致货币危机的经济学机制。</description>
+      <guid isPermaLink="false">jinrong-yanjiu|20世纪30—40年代中国的固定汇率和汇率危机|http://www.jryj.org.cn/CN/abstract/abstract1676.shtml</guid>
     </item>
     <item>
       <title>2011学术前沿论坛</title>
