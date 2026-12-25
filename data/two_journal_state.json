@@ -2,8 +2,19 @@
   "schema_version": 4,
   "journals": {
     "economic-research": {
-      "snapshot_hash": "7964bc7a883479237129f3bea6ca157d4237f15aa1e943d0f252329d8e5f44a3",
+      "snapshot_hash": "a981b3e1b33c36079e0febc34d8a524846b6f6e0bf4bc5987f7cca5ac302e224",
       "articles": {
+        "economic-research|研究阐释宣传 党的二十大和二十届历次全会精神|https://www.ncpssd.org/topics/details?id=1107&resourceType=203&wfColumn=1|": {
+          "journal_id": "economic-research",
+          "journal_name": "经济研究",
+          "tier": "A1",
+          "title": "研究阐释宣传 党的二十大和二十届历次全会精神",
+          "url": "https://www.ncpssd.org/topics/details?id=1107&resourceType=203&wfColumn=1",
+          "author": "",
+          "published": null,
+          "summary": "2026年第12期",
+          "source_url": "https://www.ncpssd.org/journal/details?gch=95645X&langType=1&num=12&years=2026"
+        },
         "economic-research|研究阐释宣传 党的二十大和二十届 历次全会精神|https://www.ncpssd.org/topics/details?id=1107&resourceType=203&wfColumn=1|": {
           "journal_id": "economic-research",
           "journal_name": "经济研究",
@@ -69,12 +80,34 @@
           "published": null,
           "summary": "2026年第12期",
           "source_url": "https://ncpssd.org/journal/details?gch=95645X&langType=1&num=12&years=2026"
+        },
+        "economic-research|习近平 新时代中国特色社会主义思想|https://www.ncpssd.org/topics/detailsList?id=1103&resourceType=0&wfColumn=1|": {
+          "journal_id": "economic-research",
+          "journal_name": "经济研究",
+          "tier": "A1",
+          "title": "习近平 新时代中国特色社会主义思想",
+          "url": "https://www.ncpssd.org/topics/detailsList?id=1103&resourceType=0&wfColumn=1",
+          "author": "",
+          "published": null,
+          "summary": "2026年第12期",
+          "source_url": "https://www.ncpssd.org/journal/details?gch=95645X&langType=1&num=12&years=2026"
         }
       }
     },
     "management-world": {
-      "snapshot_hash": "c3f261f493d972f7d6002c47abc11ab7c2346f134183fcb7ac5a9004b0a77212",
+      "snapshot_hash": "ebc69ffcdbaf78134c034a8b96377a622909ae11f15966a8574548e81bd12b33",
       "articles": {
+        "management-world|研究阐释宣传 党的二十大和二十届历次全会精神|https://www.ncpssd.org/topics/details?id=1107&resourceType=203&wfColumn=1|": {
+          "journal_id": "management-world",
+          "journal_name": "管理世界",
+          "tier": "A2",
+          "title": "研究阐释宣传 党的二十大和二十届历次全会精神",
+          "url": "https://www.ncpssd.org/topics/details?id=1107&resourceType=203&wfColumn=1",
+          "author": "",
+          "published": null,
+          "summary": "2026年第12期",
+          "source_url": "https://www.ncpssd.org/journal/details?gch=95499X&langType=1&num=12&years=2026"
+        },
         "management-world|研究阐释宣传 党的二十大和二十届 历次全会精神|https://www.ncpssd.org/topics/details?id=1107&resourceType=203&wfColumn=1|": {
           "journal_id": "management-world",
           "journal_name": "管理世界",
@@ -140,6 +173,17 @@
           "published": null,
           "summary": "2026年第12期",
           "source_url": "https://ncpssd.org/journal/details?gch=95499X&langType=1&num=12&years=2026"
+        },
+        "management-world|习近平 新时代中国特色社会主义思想|https://www.ncpssd.org/topics/detailsList?id=1103&resourceType=0&wfColumn=1|": {
+          "journal_id": "management-world",
+          "journal_name": "管理世界",
+          "tier": "A2",
+          "title": "习近平 新时代中国特色社会主义思想",
+          "url": "https://www.ncpssd.org/topics/detailsList?id=1103&resourceType=0&wfColumn=1",
+          "author": "",
+          "published": null,
+          "summary": "2026年第12期",
+          "source_url": "https://www.ncpssd.org/journal/details?gch=95499X&langType=1&num=12&years=2026"
         }
       }
     }
