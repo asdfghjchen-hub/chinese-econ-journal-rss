@@ -2,7 +2,7 @@
   "schema_version": 4,
   "journals": {
     "economic-research": {
-      "snapshot_hash": "d62892a1c1666be83b30d4a1685a71a7ed6821d13e67a5ad1a0205c0f19ce469",
+      "snapshot_hash": "9966e30a4c28a18d5221b98e65959522721d18314b7d3882eac87839c7899b03",
       "articles": {
         "economic-research|研究阐释宣传 党的二十大和二十届历次全会精神|https://www.ncpssd.org/topics/details?id=1107&resourceType=203&wfColumn=1|": {
           "journal_id": "economic-research",
@@ -95,7 +95,7 @@
       }
     },
     "management-world": {
-      "snapshot_hash": "992d9e752715ce3895b37f1f06d42baeacea28c6433a23780df01789ddb4121c",
+      "snapshot_hash": "055e522eaf2f66fee7a7f3e96e9edbe802f40d030925c300415281add741f461",
       "articles": {
         "management-world|研究阐释宣传 党的二十大和二十届历次全会精神|https://www.ncpssd.org/topics/details?id=1107&resourceType=203&wfColumn=1|": {
           "journal_id": "management-world",
